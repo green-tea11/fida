@@ -1,0 +1,55 @@
+# --- секреты и локальные данные ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials*.json
+server/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.log
+
+# --- зависимости и сборки ---
+node_modules/
+coverage/
+dist/
+CourseApp/android/
+CourseApp/ios/
+CourseApp/.expo/
+CourseApp/public/canvaskit.wasm
+*.apk
+*.aab
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+
+# --- мусор офиса, ОС и инструментов ---
+~$*
+.DS_Store
+Thumbs.db
+.taste-skill/
+.claude/
+csp-fail.jpg
+tunnel-fail.jpg
+qa-report/
+
+# --- записи и отчёты проверок ---
+*.wav
+*.mp3
+*.webm
+*.m4a
+
+# --- хранятся только у автора: тексты курсового и дипломного проекта (антиплагиат до защиты),
+#     исходные материалы курсовой и версия 1 на n8n (личные адреса ngrok и выгрузки workflow) ---
+docs/diploma/
+docs/coursework/
+курсовой/
+archive/
